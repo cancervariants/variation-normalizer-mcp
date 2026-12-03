@@ -1,0 +1,43 @@
+[project]
+site_name = "Variation Normalizer MCP Server"
+site_description = "MCP server for Variation Normalizer."
+site_url = "https://cancervariants.github.io/variation-normalizer-mcp/"
+repo_url = "https://github.com/cancervariants/variation-normalizer-mcp"
+repo_name = "cancervariants/variation-normalizer-mcp"
+edit_uri = "edit/main/docs/"
+dev_addr = "127.0.0.1:8002"
+nav = [
+  { "Home" = "index.md" },
+  { "Quickstart" = "quickstart.md" },
+  { "Setup" = [
+    { "Variation Normalizer service" = "variation-normalizer-service-setup.md" },
+    { "Python" = "python-setup.md" },
+  ] },
+  { "Configuration reference" = "configuration.md" },
+  { "Contributing" = "contributing.md" },
+]
+
+[project.extra.version]
+provider = "mike"
+default = "latest"
+alias = true
+
+[project.theme]
+features = ["content.code.copy"]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
